@@ -102,6 +102,11 @@ def page(t):
     low = html.escape(name_plain if name_plain.startswith("Children") else name_plain.lower())
     nm = html.escape(name_plain)
     msg = f"Hello Agarwal Dental Centre, I would like to know about {name_plain} with Dr. Ashish Agarwal."
+    best_q = t.get("best_q") or f"How do I choose the best dentist for {low} in Dilshad Garden?"
+    best_a = (f"Look for a dentist with real experience in {low}, who explains your options and the cost honestly before starting, "
+              "and who follows strict sterilisation. Many families in Dilshad Garden and East Delhi trust "
+              "<b>Dr. Ashish Agarwal</b> at Agarwal Dental Centre for exactly these reasons: experienced hands and genuine advice.")
+    t = dict(t, faqs=list(t["faqs"]) + [(best_q, best_a)])
     faqs_html = "\n".join(f"        <details><summary>{q}</summary><p>{a}</p></details>" for q, a in t["faqs"])
     signs = "\n".join(f"          <li>{s}</li>" for s in t["signs"])
     steps = "\n".join(f"          <li><div><b>{h}</b><span>{d}</span></div></li>" for h, d in t["steps"])

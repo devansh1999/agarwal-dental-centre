@@ -99,6 +99,7 @@ TREATMENTS = [
 },
 {
  "slug": "teeth-cleaning",
+ "best_q": "How do I choose the best dentist for teeth cleaning in Dilshad Garden?",
  "name": "Teeth Cleaning & Dental Check-up",
  "short": "Teeth cleaning",
  "h1": "Teeth Cleaning &amp; Dental Check-up in Dilshad Garden",
@@ -297,6 +298,7 @@ TREATMENTS = [
 },
 {
  "slug": "kids-dentist",
+ "best_q": "How do I choose the best kids dentist in Dilshad Garden?",
  "name": "Children's Dentistry",
  "short": "Kids dentistry",
  "h1": "Children's Dentist in Dilshad Garden, Delhi",
@@ -323,6 +325,7 @@ TREATMENTS = [
 },
 {
  "slug": "emergency-dentist",
+ "best_q": "How do I find the best emergency dentist near Dilshad Garden?",
  "name": "Emergency Dental Care",
  "short": "Emergency care",
  "h1": "Emergency Dentist in Dilshad Garden, Delhi",
