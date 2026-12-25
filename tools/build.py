@@ -169,7 +169,7 @@ def page(t):
           <a class="btn btn-wa" href="{wa(msg)}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Ask on WhatsApp</a>
           <a class="btn btn-call" href="tel:+918595511832"><svg><use href="#i-phone"/></svg>Call 85955 11832</a>
         </div>
-        <p class="doc-line"><img src="/images/dr-ashish-agarwal-330.webp" alt="" width="40" height="40"><span>Treated by <b>Dr. Ashish Agarwal</b> · Agarwal Dental Centre, Dilshad Garden</span></p>
+        <p class="doc-line"><img src="/logo/agarwal-dental-icon.svg" alt="" width="30" height="30"><span>Treated by <b>Dr. Ashish Agarwal</b> · Agarwal Dental Centre, Dilshad Garden</span></p>
       </div>
       <img class="page-hero-img" src="/images/{img}-800.webp" srcset="/images/{img}-480.webp 480w, /images/{img}-800.webp 800w" sizes="(max-width:980px) 100vw, 480px" width="800" height="500" alt="{t["alt"]}" fetchpriority="high" decoding="async">
     </div>
